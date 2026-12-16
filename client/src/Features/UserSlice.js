@@ -15,7 +15,7 @@ export const registerUser = createAsyncThunk("users/registerUser",
         try
         {
             const response = await
-            axios.post("http://localhost:3001/registerUser", {
+            axios.post("https://techconnect-fullstack-mini-project.onrender.com/registerUser", {
                 username:UsersData.username,
                 email:UsersData.email,
                 password:UsersData.password,
@@ -40,7 +40,7 @@ export const login = createAsyncThunk("users/login",
         try
         {
             const response = await
-            axios.post("http://localhost:3001/login", {
+            axios.post("https://techconnect-fullstack-mini-project.onrender.com/login", {
                 email:UsersData.email,
                 password:UsersData.password,
             });
@@ -61,7 +61,7 @@ export const login = createAsyncThunk("users/login",
 export const logout = createAsyncThunk("/users/logout", async () =>
 {
     try {
-        const response = await axios.post("http://localhost:3001/logout");
+        const response = await axios.post("https://techconnect-fullstack-mini-project.onrender.com/logout");
     } catch (error) {}
 });
 
