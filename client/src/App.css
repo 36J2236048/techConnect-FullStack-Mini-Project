@@ -1,0 +1,786 @@
+/*ai chat box message*/
+.aichat-content {
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: thin;
+}
+
+.aichat-content .message {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    margin-bottom: 10px;
+}
+
+
+
+/*project submission*/
+
+.submission-card {
+    width: 70%;
+    margin: 30px auto;
+    text-align: left;
+    min-height: auto;
+}
+
+
+
+/*--------------------------------------*/
+.my-teams-page {
+    min-height: 100vh;
+    background-color: white;
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+
+/* Header */
+
+.my-teams-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.my-teams-header h1 {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.my-teams-header p {
+    color: #666;
+    font-size: 17px;
+}
+
+/* Profile Page*/
+/*Profile*/
+.myprofile{
+    text-align: center;
+    color:black;
+    font-size: large;
+}
+/*Acheivement Badge */ 
+.acheivement{
+    text-align: center;
+    color: black;
+    font-weight: bolder;
+    font-size: large;
+}
+
+/*---------------------------------*/
+/* Card */
+
+.my-team-card {
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    min-height: 300px;
+}
+
+.my-team-icon {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.my-team-card h2 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.team-type {
+    color: #555;
+    font-weight: bold;
+}
+
+.my-team-card p {
+    margin-bottom: 10px;
+}
+
+/*--------------------------------------*/
+/* FAQs Button */
+.FAQs{
+    margin-top: 15px;
+    background-color:#86c2fb !important;
+    border-color: #86c2fb !important;
+    color:black !important;
+    border: none;
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 10px;
+}
+.FAQs:hover{
+    background-color: #70b3f5 !important;
+    border-color: #70b3f5 !important;
+
+}
+/*----------------------------------*/
+
+/* Button */
+
+.open-team-button {
+    width: 100%;
+    margin-top: 15px;
+    background-color:#86c2fb !important;
+    border-color: #86c2fb !important;
+    color:black !important;
+    border: none;
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.open-team-button:hover {
+    background-color: #70b3f5 !important;
+    border-color: #70b3f5 !important;
+}
+/*--------------------------------------*/
+.chat-page {
+    min-height: 100vh;
+    background-color: white;
+    padding-top: 30px;
+    padding-bottom: 60px;
+}
+
+
+/* Header */
+
+.chat-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.chat-header h1 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.chat-header p {
+    color: #666;
+}
+
+
+/* Chat Box */
+
+/* Chat Box */
+
+.chat-box {
+    max-width: 800px;
+    margin: auto;
+    height: 450px;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Chat Content */
+
+/* Chat Box */
+
+.chat-box {
+    width: 100%;
+    max-width: 800px;
+    height: 450px !important;
+    max-height: 450px !important;
+    margin: auto;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* Chat Content */
+
+.chat-box .chat-content {
+    height: 448px !important;
+    max-height: 448px !important;
+    overflow-y: scroll !important;
+    overflow-x: hidden;
+    padding: 15px;
+    display: block;
+    box-sizing: border-box;
+}
+
+/* Scrollbar */
+
+.chat-box .chat-content::-webkit-scrollbar {
+    width: 10px;
+}
+
+.chat-box .chat-content::-webkit-scrollbar-thumb {
+    background-color: #70b3f5;
+    border-radius: 10px;
+}
+
+.chat-box .chat-content::-webkit-scrollbar-track {
+    background-color: #eee;
+}
+/* Messages */
+
+.message {
+    width: fit-content;
+    max-width: 70%;
+    background-color: #f1f1f1;
+    padding: 10px 15px;
+    border-radius: 12px;
+    margin-bottom: 3px;
+}
+
+.message strong {
+    font-size: 14px;
+}
+
+.message p {
+    margin: 5px 0 0 0;
+}
+
+
+/* My Messages */
+
+.my-message {
+    margin-left: auto;
+    background-color: #70b3f5;
+}
+
+.message-time {
+    font-size: 11px;
+    color: #888;
+    margin-bottom: 15px;
+}
+.my-time {
+    text-align: right;
+    margin-right: 5px;
+}
+
+
+/* Input */
+
+.message-input {
+    max-width: 800px;
+    margin: 20px auto 0;
+    display: flex;
+    gap: 10px;
+}
+
+.message-input input {
+    height: 45px;
+    border-radius: 8px;
+}
+
+
+/* Send */
+
+.send-button {
+    background-color:#86c2fb !important;
+    border-color: #86c2fb !important;
+    color:black !important;
+    font-weight: bold;
+    padding: 0 25px;
+    border-radius: 8px;
+}
+
+.send-button:hover {
+    background-color: #70b3f5 !important;
+    border-color: #70b3f5 !important;
+    color: black;
+}
+
+
+/* Back */
+
+.back-button {
+    background-color:#86c2fb !important;
+    border-color: #86c2fb !important;
+    color:black !important;
+    margin-bottom: 20px;
+}
+
+.back-button:hover {
+    background-color: #70b3f5 !important;
+    border-color: #70b3f5 !important;
+}
+
+/*----------------------------------*/
+.team-details-page {
+    min-height: 100vh;
+    background-color: white;
+    padding-top: 30px;
+    padding-bottom: 60px;
+}
+
+
+/* Back Button */
+
+.back-button {
+    background-color: transparent;
+    border: none;
+    color: black;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.back-button:hover {
+    background-color: transparent;
+    color: #18d900;
+}
+
+
+/* Team Header */
+
+.team-details-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.large-team-icon {
+    font-size: 65px;
+    margin-bottom: 10px;
+}
+
+.team-details-header h1 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.team-details-header p {
+    color: #666;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+
+/* Join Button */
+
+.join-button {
+    margin-top: 15px;
+    background-color: #86c2fb !important;
+    border-color: #86c2fb !important;
+    color:  black !important;
+    border: none;
+    font-weight: bold;
+    padding: 10px 35px;
+    border-radius: 8px;
+}
+
+.join-button:hover {
+    background-color:#70b3f5!important;
+    border-color: #70b3f5!important;
+}
+
+
+/* Cards */
+
+.details-card {
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    min-height: 220px;
+    margin-bottom: 25px;
+}
+
+.details-card h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+
+/* Members */
+
+.member {
+    display: flex;
+    flex-direction: column;
+    padding: 12px 0;
+   
+}
+.leader-label-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 5px;
+}
+
+.leader-label {
+    background-color: #70b3f5;
+    color: rgb(0, 0, 0);
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.member span {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.member small {
+    color: #777;
+    margin-top: 4px;
+}
+
+
+/* Rating */
+
+.rating-card {
+    text-align: center;
+}
+
+.big-rating {
+    color: #ffd23f;
+    font-size: 32px;
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+}
+
+.rating-card h3 {
+    font-size: 25px;
+}
+
+.rating-card p {
+    color: #666;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+
+/* Chat */
+
+.chat-card {
+    min-height: auto;
+}
+
+.chat-button {
+    background-color: #86c2fb !important;
+    border-color: #86c2fb !important;
+    color:  black !important;
+    font-weight: bold;
+    padding: 10px 25px;
+    border-radius: 8px;
+}
+
+.chat-button:hover {
+   background-color:#70b3f5!important;
+    border-color: #70b3f5!important;
+}
+
+
+/* Projects */
+
+.projects-section {
+    margin-top: 25px;
+}
+
+.projects-section h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.project-card {
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.project-card h3 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.project-card p {
+    color: #666;
+    margin-bottom: 8px;
+}
+
+/*------------------------------*/
+.teams-page {
+    min-height: 100vh;
+    background-color: white;
+    padding-bottom: 50px;
+}
+
+
+/* Page Header */
+
+
+.teams-header {
+    text-align: center;
+    padding-top: 40px;
+    padding-bottom: 25px;
+}
+
+.teams-header h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.teams-header p {
+    font-size: 18px;
+    color: #666;
+}
+
+
+/* Search Section */
+
+.search-section {
+    margin-top: 20px;
+    margin-bottom: 45px;
+}
+
+.search-input,
+.specialization-select {
+    height: 45px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+
+/* Available Teams */
+
+.available-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+
+/* Team Card */
+
+.team-card {
+    border: 100px solid #ddd;
+    border-radius: 15px;
+    height: 390px;
+    transition: 0.2s;
+    
+}
+
+.team-card:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+
+
+/* Team Icon */
+
+
+
+
+/* Team Name */
+
+.team-card h3 {
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+
+/* Specialization */
+
+.specialization {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+
+/* Team Information */
+
+.team-card p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+
+/* System Rating */
+
+.team-rating {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+
+/* View Button */
+
+.view-button {
+    width: 100%;
+    background-color: #86c2fb !important;
+    border-color: #86c2fb !important;
+    color: black !important;
+    border: none;
+    font-weight: bold;
+    border-radius: 8px;
+    height: 42px;
+}
+
+.view-button:hover {
+  background-color: #70b3f5 !important;
+  border-color: #70b3f5 !important;
+}
+/*------------------------------*/
+.footer{
+  display: flex;
+  background-color: #86c2fb;
+  height: 50px;
+  color:#522a27;
+  justify-content: center;
+  align-items: center;
+  font-weight: bolder;
+  flex-shrink: 0;
+
+}
+.login-container {
+  position: relative;
+}
+
+.userImage {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+}
+
+
+.text{
+  text-align: center;
+}
+.img{
+  display:block;
+  margin: auto;
+  width: 50%;
+}
+.p{
+  text-align: center;
+  font-size: x-large;
+  padding-left: 50px;
+  padding-right: 50px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  font-weight: bold;
+}
+.div-form{
+  border-style: solid;
+  border-width: thin;
+  font-size: 24px;
+  padding-left: 50px;
+  padding-right: 50px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  background-color: rgb(252, 252, 252);
+  border-radius: 10px;
+  width: 100%;
+  height: 100%;
+  border-color: #f3f0f0; 
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.columndiv1{
+  border-color: #a6d49f;
+  font-size: xx-large;
+  background-color: rgb(252, 252, 252);
+  padding-top: 50px;
+  padding-bottom: 50px;
+  align-items: center;
+  justify-content: center;
+}
+.login-form input{
+  margin: 2px;
+
+  
+}
+.formrow{
+  background-color: #86c2fb;
+  padding: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center
+  
+}
+.header{
+  display: flex;
+  align-items:center; 
+  padding: 1px;
+  background-color:#f9fff9;
+}
+.header-hover:hover{
+  overflow: hidden;
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 16px; 
+  border-radius: 4px; 
+  background-color:#86c2fb;
+}
+.header-active{
+  color: black;
+  text-decoration: none;
+}
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+.mySlides {
+  display: none;
+  width:50%
+}
+
+.App {
+  text-align: center;
+}
+
+.logo{
+  height:80px;
+  width:180px;
+}
+
+.userImage {
+  width: 90%;
+  height: 600px;
+  opacity: 0.5;
+  display: flex;
+  flex:1;
+  margin: 0;
+  padding: 0;
+  background-position: center;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.error{
+  color: red;
+  font-size: small;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
