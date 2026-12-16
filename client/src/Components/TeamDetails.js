@@ -245,7 +245,7 @@ const hasSubmission =Boolean(team.abstract) ||(team.projectFiles && team.project
                     {team.projectFiles.map((file, index) => (
                         <div key={index}>
                             <a
-                                href={"http://localhost:3001/uploads/" + file}
+                                href={"https://techconnect-fullstack-mini-project.onrender.com/uploads/" + file}
                                 target="_blank"
                                 rel="noreferrer"
                             >
