@@ -148,7 +148,7 @@ const filteredTeams = TeamsData.filter((team) => {
         <Card className="team-card">
 
             <img
-                src={"http://localhost:3001/uploads/" + team.teampic}
+                src={"https://techconnect-fullstack-mini-project.onrender.com/uploads/" + team.teampic}
                 alt={team.teamname}
                 style={{ width: "100%", height: "200px", objectFit: "cover" }}
             />
