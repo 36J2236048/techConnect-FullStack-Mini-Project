@@ -64,7 +64,7 @@ const handleSend = async () => {
         const userId = localStorage.getItem("userId");
 
         const response = await axios.post(
-            "http://localhost:3001/aiChat",
+            "https://techconnect-fullstack-mini-project.onrender.com/aiChat",
             {
                 userId: userId,
                 questionType: questionType,
