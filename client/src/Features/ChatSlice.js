@@ -14,7 +14,7 @@ export const saveChat = createAsyncThunk(
     async (chatData, { rejectWithValue }) => {
         try {
             const response = await axios.post(
-                "http://localhost:3001/saveChat",
+                "https://techconnect-fullstack-mini-project.onrender.com/saveChat",
                 {
                     Msg: chatData.Msg,
                     email: chatData.email,
@@ -36,7 +36,7 @@ export const getChats = createAsyncThunk(
     async (teamId, { rejectWithValue }) => {
         try {
             const response = await axios.get(
-                `http://localhost:3001/getChats/${teamId}`
+                `https://techconnect-fullstack-mini-project.onrender.com/getChats/${teamId}`
             );
 
             return response.data.posts;
@@ -54,7 +54,7 @@ export const deleteMsg = createAsyncThunk(
   async (MsgId) => {
     try {
       const response = await axios.delete(
-        `http://localhost:3001/deleteMsg/${MsgId}`
+        `https://techconnect-fullstack-mini-project.onrender.com/deleteMsg/${MsgId}`
       );
 
       const post = response.data.post; // The deleted post returned by the API
