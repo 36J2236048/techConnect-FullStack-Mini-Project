@@ -13,7 +13,7 @@ export const adminLogin = createAsyncThunk(
     "users/adminLogin",
     async (AdminData, { rejectWithValue }) => {
         try{
-            const response = await axios.post("http://localhost:3001/adminLogin", {
+            const response = await axios.post("https://techconnect-fullstack-mini-project.onrender.com/adminLogin", {
                 email: AdminData.email,
                 password: AdminData.password,
             });
@@ -29,7 +29,7 @@ export const adminLogin = createAsyncThunk(
 export const adminLogout = createAsyncThunk("/users/adminLogout", async () =>
 {
     try {
-        const response = await axios.post("http://localhost:3001/adminLogout");
+        const response = await axios.post("https://techconnect-fullstack-mini-project.onrender.com/adminLogout");
     } catch (error) {}
 });
 
