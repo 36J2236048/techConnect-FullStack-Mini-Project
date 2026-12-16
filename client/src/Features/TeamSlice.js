@@ -14,7 +14,7 @@ export const registerTeam = createAsyncThunk(
     "teams/registerTeam",
     async (TeamsData) => {
         const response = await axios.post(
-            "http://localhost:3001/registerTeam",
+            "https://techconnect-fullstack-mini-project.onrender.com/registerTeam",
             TeamsData
         );
 
@@ -25,7 +25,7 @@ export const registerTeam = createAsyncThunk(
 export const getTeams = createAsyncThunk(
     "teams/getTeams",
     async () => {
-        const response = await axios.get("http://localhost:3001/getTeams");
+        const response = await axios.get("https://techconnect-fullstack-mini-project.onrender.com/getTeams");
         return response.data.teams;
     }
 );
@@ -35,7 +35,7 @@ export const getTeamById = createAsyncThunk(
     "teams/getTeamById",
     async (id) => {
         const response = await axios.get(
-            `http://localhost:3001/getTeam/${id}`
+            `https://techconnect-fullstack-mini-project.onrender.com/getTeam/${id}`
         );
 
         return response.data.team;
@@ -47,7 +47,7 @@ export const joinTeam = createAsyncThunk(
     async ({ teamId, userId }, { rejectWithValue }) => {
         try {
             const response = await axios.put(
-                `http://localhost:3001/joinTeam/${teamId}`,
+                `https://techconnect-fullstack-mini-project.onrender.com/joinTeam/${teamId}`,
                 { userId: userId }
             );
 
@@ -65,7 +65,7 @@ export const updateTeamSubmission = createAsyncThunk(
     async ({ teamId, submissionData }) => {
 
         const response = await axios.put(
-            `http://localhost:3001/updateTeamSubmission/${teamId}`,
+            `https://techconnect-fullstack-mini-project.onrender.com/updateTeamSubmission/${teamId}`,
             submissionData
         );
 
@@ -78,7 +78,7 @@ export const deleteProjectFile = createAsyncThunk(
     async ({ teamId, filename }) => {
         const userId = localStorage.getItem("userId");
         const response = await axios.put(
-            `http://localhost:3001/deleteProjectFile/${teamId}`,
+            `https://techconnect-fullstack-mini-project.onrender.com/deleteProjectFile/${teamId}`,
             { filename: filename,
                 userId:userId
              }
@@ -92,7 +92,7 @@ export const deleteProjectFile = createAsyncThunk(
 export const deleteTeam = createAsyncThunk("teams/deleteTeam", async (teamId) => {
     try {
         const response = await axios.delete(
-            `http://localhost:3001/deleteTeam/${teamId}`
+            `https://techconnect-fullstack-mini-project.onrender.com/deleteTeam/${teamId}`
         );
         return response.data.team; //return the deleted team to Redux
     } catch (error) {
@@ -104,7 +104,7 @@ export const deleteTeam = createAsyncThunk("teams/deleteTeam", async (teamId) =>
 export const rateTeam = createAsyncThunk("teams/rateTeam", async ({ teamId, rating }, {rejectWithValue }) => {
     try {
         const response = await axios.put(
-            `http://localhost:3001/rateTeam/${teamId}`, { rating }
+            `https://techconnect-fullstack-mini-project.onrender.com/rateTeam/${teamId}`, { rating }
         );
         return response.data.team;
     } catch (error) {
